@@ -7,266 +7,277 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+<body class="bg-gradient-to-br from-sky-50 via-white to-indigo-50 text-slate-800 font-sans antialiased">
 
   <!-- Navbar -->
-  <nav class="sticky top-0 z-50 backdrop-blur bg-slate-950/85 border-b border-slate-800">
+  <nav class="sticky top-0 z-50 backdrop-blur-md bg-white/85 border-b border-indigo-100 shadow-sm">
     <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="#" class="text-lg font-bold tracking-tight text-indigo-400">Harshith Raj</a>
-      <div class="hidden sm:flex space-x-6 text-sm font-medium text-slate-300">
-        <a href="#about" class="hover:text-white transition">About</a>
-        <a href="#skills" class="hover:text-white transition">Skills</a>
-        <a href="#projects" class="hover:text-white transition">Projects</a>
-        <a href="#certifications" class="hover:text-white transition">Certifications</a>
-        <a href="#contact" class="hover:text-white transition">Contact</a>
+      <a href="#" class="text-xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-cyan-500">
+        Harshith Raj
+      </a>
+      <div class="hidden sm:flex items-center space-x-6 text-sm font-semibold text-slate-600">
+        <a href="#about" class="hover:text-indigo-600 transition">About</a>
+        <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+        <a href="#certifications" class="hover:text-indigo-600 transition">Certifications</a>
+        <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+        <a href="https://www.linkedin.com/in/harshith-raj-b5040b1b7" target="_blank" class="text-sky-600 hover:text-sky-700 text-lg" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
       </div>
     </div>
   </nav>
 
   <!-- Hero Section -->
   <header class="max-w-5xl mx-auto px-6 py-20 md:py-28">
-    <p class="text-indigo-400 font-medium mb-3">Final Year B.Tech CSE • MGIT, Hyderabad</p>
-    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
-      Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Gonela Harshith Raj</span>.
+    <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-700 mb-5">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 mr-2 animate-pulse"></span>
+      Final Year B.Tech CSE • MGIT, Hyderabad
+    </span>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-6 leading-tight">
+      Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-sky-500 to-cyan-500">Gonela Harshith Raj</span>.
     </h1>
-    <p class="text-slate-400 text-lg md:text-xl max-w-2xl leading-relaxed mb-8">
+    <p class="text-slate-600 text-lg md:text-xl max-w-2xl leading-relaxed mb-8">
       Software Engineer &amp; Data Science enthusiast building scalable REST APIs, full-stack web applications, and end-to-end machine learning &amp; NLP pipelines.
     </p>
-    <div class="flex flex-wrap gap-4">
-      <a href="#projects" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 font-medium transition">
+    <div class="flex flex-wrap gap-3">
+      <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-sky-500 hover:from-indigo-700 hover:to-sky-600 text-white font-semibold shadow-md shadow-indigo-200 transition">
         View Projects
       </a>
-      <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-slate-500 text-slate-200 font-medium transition">
+      <a href="https://www.linkedin.com/in/harshith-raj-b5040b1b7" target="_blank" class="px-6 py-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold shadow-md shadow-sky-200 transition">
+        <i class="fab fa-linkedin mr-2"></i>LinkedIn
+      </a>
+      <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-semibold shadow-sm transition">
         <i class="fab fa-github mr-2"></i>GitHub
       </a>
-      <a href="HarshithRaj_Resume.pdf" target="_blank" class="px-6 py-3 rounded-lg border border-indigo-500/40 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 font-medium transition">
+      <a href="HarshithRaj_Resume.pdf" target="_blank" class="px-6 py-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 font-semibold transition">
         <i class="fas fa-file-pdf mr-2"></i>Resume
       </a>
     </div>
   </header>
 
   <!-- About & Education -->
-  <section id="about" class="max-w-5xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <h2 class="text-2xl font-bold mb-8 text-white">About &amp; Academics</h2>
+  <section id="about" class="max-w-5xl mx-auto px-6 py-16 border-t border-indigo-100">
+    <h2 class="text-2xl font-bold mb-8 text-slate-900">About &amp; Academics</h2>
     <div class="grid md:grid-cols-3 gap-8">
-      <div class="md:col-span-2 space-y-5 text-slate-300 leading-relaxed">
+      <div class="md:col-span-2 space-y-5 text-slate-600 leading-relaxed">
         <p>
-          I'm a final-year B.Tech Computer Science &amp; Engineering student at <strong>Mahatma Gandhi Institute of Technology (MGIT), Hyderabad</strong> (Roll No: <code>23261A05E4</code>) with a <strong>7.8 / 10 CGPA</strong> and zero active backlogs.
+          I'm a final-year B.Tech Computer Science &amp; Engineering student at <strong class="text-slate-900">Mahatma Gandhi Institute of Technology (MGIT), Hyderabad</strong> (Roll No: <code class="bg-indigo-50 text-indigo-700 px-1.5 py-0.5 rounded text-sm">23261A05E4</code>) with a <strong class="text-slate-900">7.8 / 10 CGPA</strong> and zero active backlogs.
         </p>
         <p>
-          I served as <strong>Team Leader for Smart India Hackathon (SIH) 2025</strong>, managing task delegation, team coordination, and technical problem-solving. My work spans full-stack web &amp; API engineering (Node.js, Express, Next.js, Flask, MySQL, MongoDB, PostgreSQL), cloud fundamentals (Azure AZ-900 &amp; AWS), and machine learning / NLP workflows.
+          I served as <strong class="text-slate-900">Team Leader for Smart India Hackathon (SIH) 2025</strong>, managing task delegation, team coordination, and technical problem-solving. My work spans full-stack web &amp; API engineering (Node.js, Express, Next.js, Flask, MySQL, MongoDB, PostgreSQL), cloud fundamentals (Azure AZ-900 &amp; AWS), and machine learning / NLP workflows.
         </p>
-        <div class="pt-2">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2"></span>
+        <div class="pt-1">
+          <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 mr-2"></span>
             Open to Internships &amp; Full-Time Roles
           </span>
         </div>
       </div>
 
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4 text-sm">
+      <div class="bg-white border border-indigo-100 shadow-sm rounded-2xl p-6 space-y-4 text-sm">
         <div>
-          <p class="text-slate-500 text-xs uppercase tracking-wider">B.Tech CSE (JNTUH)</p>
-          <p class="text-slate-100 font-semibold">MGIT, Hyderabad</p>
-          <p class="text-indigo-400">CGPA: 7.8 / 10</p>
+          <p class="text-slate-400 text-xs font-semibold uppercase tracking-wider">B.Tech CSE (JNTUH)</p>
+          <p class="text-slate-900 font-bold">MGIT, Hyderabad</p>
+          <p class="text-indigo-600 font-semibold">CGPA: 7.8 / 10</p>
         </div>
-        <div class="border-t border-slate-800 pt-3">
-          <p class="text-slate-500 text-xs uppercase tracking-wider">Class XII (TSBIE, 2021)</p>
-          <p class="text-slate-100 font-semibold">Loyola Academy Jr. College</p>
-          <p class="text-indigo-400">93% (MPC)</p>
+        <div class="border-t border-slate-100 pt-3">
+          <p class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Class XII (TSBIE, 2021)</p>
+          <p class="text-slate-900 font-bold">Loyola Academy Jr. College</p>
+          <p class="text-indigo-600 font-semibold">93% (MPC)</p>
         </div>
-        <div class="border-t border-slate-800 pt-3">
-          <p class="text-slate-500 text-xs uppercase tracking-wider">Class X (CBSE, 2020)</p>
-          <p class="text-slate-100 font-semibold">St. Michael's School</p>
-          <p class="text-indigo-400">90%</p>
+        <div class="border-t border-slate-100 pt-3">
+          <p class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Class X (CBSE, 2020)</p>
+          <p class="text-slate-900 font-bold">St. Michael's School</p>
+          <p class="text-indigo-600 font-semibold">90%</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Skills Section -->
-  <section id="skills" class="max-w-5xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <h2 class="text-2xl font-bold mb-8 text-white">Technical Skills</h2>
+  <section id="skills" class="max-w-5xl mx-auto px-6 py-16 border-t border-indigo-100">
+    <h2 class="text-2xl font-bold mb-8 text-slate-900">Technical Skills</h2>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <h3 class="text-indigo-400 font-semibold mb-3 text-sm"><i class="fas fa-code mr-2"></i>Languages</h3>
-        <div class="flex flex-wrap gap-2 text-xs text-slate-300">
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Java</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Python</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">JavaScript</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">PHP</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">SQL</span>
+      <div class="bg-white border border-indigo-100 shadow-sm rounded-2xl p-5">
+        <h3 class="text-indigo-600 font-bold mb-3 text-sm"><i class="fas fa-code mr-2"></i>Languages</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-indigo-800">
+          <span class="px-2.5 py-1 bg-indigo-50 rounded-full">Java</span>
+          <span class="px-2.5 py-1 bg-indigo-50 rounded-full">Python</span>
+          <span class="px-2.5 py-1 bg-indigo-50 rounded-full">JavaScript</span>
+          <span class="px-2.5 py-1 bg-indigo-50 rounded-full">PHP</span>
+          <span class="px-2.5 py-1 bg-indigo-50 rounded-full">SQL</span>
         </div>
       </div>
 
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <h3 class="text-cyan-400 font-semibold mb-3 text-sm"><i class="fas fa-layer-group mr-2"></i>Web &amp; Backend</h3>
-        <div class="flex flex-wrap gap-2 text-xs text-slate-300">
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">React</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Next.js</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Node.js</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Express.js</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Flask</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">REST APIs</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">HTML5 / CSS3</span>
+      <div class="bg-white border border-cyan-100 shadow-sm rounded-2xl p-5">
+        <h3 class="text-cyan-600 font-bold mb-3 text-sm"><i class="fas fa-layer-group mr-2"></i>Web &amp; Backend</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-cyan-800">
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">React</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">Next.js</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">Node.js</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">Express.js</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">Flask</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">REST APIs</span>
+          <span class="px-2.5 py-1 bg-cyan-50 rounded-full">HTML5 / CSS3</span>
         </div>
       </div>
 
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <h3 class="text-emerald-400 font-semibold mb-3 text-sm"><i class="fas fa-database mr-2"></i>Data &amp; Databases</h3>
-        <div class="flex flex-wrap gap-2 text-xs text-slate-300">
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">MySQL</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">MongoDB</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">PostgreSQL</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Scikit-learn</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Pandas</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">NumPy</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">NLTK / TF-IDF</span>
+      <div class="bg-white border border-emerald-100 shadow-sm rounded-2xl p-5">
+        <h3 class="text-emerald-600 font-bold mb-3 text-sm"><i class="fas fa-database mr-2"></i>Data &amp; Databases</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-emerald-800">
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">MySQL</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">MongoDB</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">PostgreSQL</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">Scikit-learn</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">Pandas</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">NumPy</span>
+          <span class="px-2.5 py-1 bg-emerald-50 rounded-full">NLTK / TF-IDF</span>
         </div>
       </div>
 
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <h3 class="text-amber-400 font-semibold mb-3 text-sm"><i class="fas fa-tools mr-2"></i>DevOps &amp; Core CS</h3>
-        <div class="flex flex-wrap gap-2 text-xs text-slate-300">
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Docker</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Jenkins</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Git &amp; GitHub</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">Figma</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">DSA / OOP</span>
-          <span class="px-2.5 py-1 bg-slate-800 rounded-full">DBMS / OS / CN</span>
+      <div class="bg-white border border-amber-100 shadow-sm rounded-2xl p-5">
+        <h3 class="text-amber-600 font-bold mb-3 text-sm"><i class="fas fa-tools mr-2"></i>DevOps &amp; Core CS</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-amber-800">
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">Docker</span>
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">Jenkins</span>
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">Git &amp; GitHub</span>
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">Figma</span>
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">DSA / OOP</span>
+          <span class="px-2.5 py-1 bg-amber-50 rounded-full">DBMS / OS / CN</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="max-w-5xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <h2 class="text-2xl font-bold mb-8 text-white">Featured Projects</h2>
+  <section id="projects" class="max-w-5xl mx-auto px-6 py-16 border-t border-indigo-100">
+    <h2 class="text-2xl font-bold mb-8 text-slate-900">Featured Projects</h2>
     <div class="grid md:grid-cols-2 gap-6">
 
-      <!-- 1. PM-AJAY -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
+      <!-- 1. DineDesk -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
         <div>
           <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">PM-AJAY Agency Mapping &amp; Prediction</h3>
-            <span class="text-xs px-2.5 py-1 bg-indigo-500/10 text-indigo-400 rounded-full font-medium">ML / Flask</span>
+            <h3 class="text-lg font-bold text-slate-900">DineDesk — Restaurant Order Tracker</h3>
+            <span class="text-xs px-2.5 py-1 bg-cyan-100 text-cyan-700 rounded-full font-semibold">Full-Stack</span>
           </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
-            Flask-based application for mapping and analyzing implementing agencies under PM-AJAY. Integrated ML for agency prediction, processed government CSV datasets with Python, and built monitoring visualizations.
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+            Next.js &amp; Prisma application with Neon PostgreSQL backend featuring a live order queue (<code class="bg-slate-100 px-1 rounded">PENDING</code> → <code class="bg-slate-100 px-1 rounded">SERVED</code>) and table reservation management.
           </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Python</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Flask</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Machine Learning</span>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Next.js</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Prisma</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">PostgreSQL</span>
           </div>
         </div>
-        <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View on GitHub <i class="fas fa-arrow-right ml-1"></i>
+        <a href="https://github.com/GonelaHarshithRaj19/CODSOFT_TASK2" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> View Repository <i class="fas fa-arrow-right ml-1"></i>
         </a>
       </div>
 
-      <!-- 2. ForkFinder AI -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
+      <!-- 2. NLP Sentiment Analysis -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
         <div>
           <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">ForkFinder AI Restaurant Platform</h3>
-            <span class="text-xs px-2.5 py-1 bg-cyan-500/10 text-cyan-400 rounded-full font-medium">Full-Stack</span>
+            <h3 class="text-lg font-bold text-slate-900">NLP Sentiment Analysis Pipeline</h3>
+            <span class="text-xs px-2.5 py-1 bg-indigo-100 text-indigo-700 rounded-full font-semibold">NLP / ML</span>
           </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
-            Full-stack restaurant discovery platform featuring geolocation-based search, scalable REST APIs for restaurant data management, and personalized recommendation functionality.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Node.js</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">MongoDB</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">REST APIs</span>
-          </div>
-        </div>
-        <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View on GitHub <i class="fas fa-arrow-right ml-1"></i>
-        </a>
-      </div>
-
-      <!-- 3. DineDesk -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">DineDesk — Restaurant Order Tracker</h3>
-            <span class="text-xs px-2.5 py-1 bg-cyan-500/10 text-cyan-400 rounded-full font-medium">Full-Stack</span>
-          </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
-            Next.js &amp; Prisma application with Neon PostgreSQL backend featuring a live order queue (<code>PENDING</code> → <code>SERVED</code>) and table reservation management.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Next.js</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Prisma</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">PostgreSQL</span>
-          </div>
-        </div>
-        <a href="https://github.com/GonelaHarshithRaj19/CODSOFT_TASK2" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View Repository <i class="fas fa-arrow-right ml-1"></i>
-        </a>
-      </div>
-
-      <!-- 4. School Management API -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">School Management API</h3>
-            <span class="text-xs px-2.5 py-1 bg-emerald-500/10 text-emerald-400 rounded-full font-medium">Backend API</span>
-          </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
-            RESTful backend API for school registration and management with strict input validation and geolocation-based proximity listing using Express.js and MySQL.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Node.js</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Express.js</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">MySQL</span>
-          </div>
-        </div>
-        <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View on GitHub <i class="fas fa-arrow-right ml-1"></i>
-        </a>
-      </div>
-
-      <!-- 5. NLP Sentiment Analysis -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">NLP Sentiment Analysis Pipeline</h3>
-            <span class="text-xs px-2.5 py-1 bg-indigo-500/10 text-indigo-400 rounded-full font-medium">NLP / ML</span>
-          </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
             End-to-end sentiment classification (Soft Nexis Project 3) with NLTK text preprocessing, TF-IDF vectorization, Logistic Regression, word clouds, and saved trained model.
           </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Python</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">NLTK</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Scikit-learn</span>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Python</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">NLTK</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Scikit-learn</span>
           </div>
         </div>
-        <a href="https://github.com/GonelaHarshithRaj19/soft-nexis-nlp-sentiment" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View Repository <i class="fas fa-arrow-right ml-1"></i>
+        <a href="https://github.com/GonelaHarshithRaj19/soft-nexis-nlp-sentiment" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> View Repository <i class="fas fa-arrow-right ml-1"></i>
         </a>
       </div>
 
-      <!-- 6. Titanic EDA -->
-      <div class="bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition rounded-xl p-6 flex flex-col justify-between">
+      <!-- 3. Titanic EDA -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
         <div>
           <div class="flex justify-between items-start mb-3">
-            <h3 class="text-lg font-bold text-white">Titanic Exploratory Data Analysis</h3>
-            <span class="text-xs px-2.5 py-1 bg-amber-500/10 text-amber-400 rounded-full font-medium">Data Analysis</span>
+            <h3 class="text-lg font-bold text-slate-900">Titanic Exploratory Data Analysis</h3>
+            <span class="text-xs px-2.5 py-1 bg-emerald-100 text-emerald-700 rounded-full font-semibold">Data Analysis</span>
           </div>
-          <p class="text-slate-400 text-sm mb-4 leading-relaxed">
-            Cleaned an 891-passenger dataset (Soft Nexis Project 1) with median/mode imputation, engineered features (<code>FamilySize</code>, <code>IsAlone</code>), and built 6 visual charts.
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+            Cleaned an 891-passenger dataset (Soft Nexis Project 1) with median/mode imputation, engineered features (<code class="bg-slate-100 px-1 rounded">FamilySize</code>, <code class="bg-slate-100 px-1 rounded">IsAlone</code>), and built 6 visual charts.
           </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5">
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Python</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Pandas</span>
-            <span class="px-2.5 py-1 bg-slate-800 rounded">Google Colab</span>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Python</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Pandas</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Google Colab</span>
           </div>
         </div>
-        <a href="https://github.com/GonelaHarshithRaj19/soft-nexis-titanic-eda" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">
-          View Repository <i class="fas fa-arrow-right ml-1"></i>
+        <a href="https://github.com/GonelaHarshithRaj19/soft-nexis-titanic-eda" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> View Repository <i class="fas fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+
+      <!-- 4. PM-AJAY -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+        <div>
+          <div class="flex justify-between items-start mb-3">
+            <h3 class="text-lg font-bold text-slate-900">PM-AJAY Agency Mapping &amp; Prediction</h3>
+            <span class="text-xs px-2.5 py-1 bg-violet-100 text-violet-700 rounded-full font-semibold">ML / Flask</span>
+          </div>
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+            Flask-based application for mapping and analyzing implementing agencies under PM-AJAY. Integrated ML for agency prediction, processed government CSV datasets with Python, and built monitoring visualizations.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Python</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Flask</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Machine Learning</span>
+          </div>
+        </div>
+        <a href="https://github.com/GonelaHarshithRaj19?tab=repositories" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> Browse on GitHub <i class="fas fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+
+      <!-- 5. ForkFinder AI -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+        <div>
+          <div class="flex justify-between items-start mb-3">
+            <h3 class="text-lg font-bold text-slate-900">ForkFinder AI Restaurant Platform</h3>
+            <span class="text-xs px-2.5 py-1 bg-sky-100 text-sky-700 rounded-full font-semibold">Full-Stack</span>
+          </div>
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+            Full-stack restaurant discovery platform featuring geolocation-based search, scalable REST APIs for restaurant data management, and personalized recommendation functionality.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Node.js</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">MongoDB</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">REST APIs</span>
+          </div>
+        </div>
+        <a href="https://github.com/GonelaHarshithRaj19?tab=repositories" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> Browse on GitHub <i class="fas fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+
+      <!-- 6. School Management API -->
+      <div class="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+        <div>
+          <div class="flex justify-between items-start mb-3">
+            <h3 class="text-lg font-bold text-slate-900">School Management API</h3>
+            <span class="text-xs px-2.5 py-1 bg-amber-100 text-amber-700 rounded-full font-semibold">Backend API</span>
+          </div>
+          <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+            RESTful backend API for school registration and management with strict input validation and geolocation-based proximity listing using Express.js and MySQL.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-slate-600 mb-5">
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Node.js</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">Express.js</span>
+            <span class="px-2.5 py-1 bg-slate-100 rounded-md">MySQL</span>
+          </div>
+        </div>
+        <a href="https://github.com/GonelaHarshithRaj19?tab=repositories" target="_blank" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+          <i class="fab fa-github mr-1"></i> Browse on GitHub <i class="fas fa-arrow-right ml-1"></i>
         </a>
       </div>
 
@@ -274,29 +285,29 @@
   </section>
 
   <!-- Certifications & Leadership -->
-  <section id="certifications" class="max-w-5xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <h2 class="text-2xl font-bold mb-8 text-white">Certifications &amp; Leadership</h2>
+  <section id="certifications" class="max-w-5xl mx-auto px-6 py-16 border-t border-indigo-100">
+    <h2 class="text-2xl font-bold mb-8 text-slate-900">Certifications &amp; Leadership</h2>
     <div class="grid md:grid-cols-2 gap-6">
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
-        <h3 class="text-indigo-400 font-semibold"><i class="fas fa-certificate mr-2"></i>Certifications</h3>
-        <ul class="space-y-3 text-sm text-slate-300">
-          <li class="flex justify-between"><span><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong></span><span class="text-slate-500">2026</span></li>
-          <li class="flex justify-between"><span><strong>AWS Certified Cloud Practitioner</strong></span><span class="text-slate-500">2026</span></li>
-          <li class="flex justify-between"><span><strong>Cisco: JavaScript Essentials 1 &amp; 2</strong></span><span class="text-slate-500">May 2025</span></li>
-          <li class="flex justify-between"><span><strong>Cisco: Python Essentials 1</strong></span><span class="text-slate-500">May 2025</span></li>
+      <div class="bg-white border border-indigo-100 shadow-sm rounded-2xl p-6 space-y-4">
+        <h3 class="text-indigo-600 font-bold"><i class="fas fa-certificate mr-2"></i>Certifications</h3>
+        <ul class="space-y-3 text-sm text-slate-700">
+          <li class="flex justify-between"><span><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong></span><span class="text-slate-400">2026</span></li>
+          <li class="flex justify-between"><span><strong>AWS Certified Cloud Practitioner</strong></span><span class="text-slate-400">2026</span></li>
+          <li class="flex justify-between"><span><strong>Cisco: JavaScript Essentials 1 &amp; 2</strong></span><span class="text-slate-400">May 2025</span></li>
+          <li class="flex justify-between"><span><strong>Cisco: Python Essentials 1</strong></span><span class="text-slate-400">May 2025</span></li>
         </ul>
       </div>
 
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
-        <h3 class="text-emerald-400 font-semibold"><i class="fas fa-trophy mr-2"></i>Leadership &amp; Activities</h3>
-        <div class="text-sm text-slate-300 space-y-3">
+      <div class="bg-white border border-emerald-100 shadow-sm rounded-2xl p-6 space-y-4">
+        <h3 class="text-emerald-600 font-bold"><i class="fas fa-trophy mr-2"></i>Leadership &amp; Activities</h3>
+        <div class="text-sm text-slate-600 space-y-3">
           <div>
-            <p class="font-semibold text-white">Team Leader — Smart India Hackathon (SIH) 2025</p>
-            <p class="text-slate-400 mt-1">Led project development, coordinated team collaboration, managed task delegation, and drove problem-solving during the national competition.</p>
+            <p class="font-bold text-slate-900">Team Leader — Smart India Hackathon (SIH) 2025</p>
+            <p class="mt-1">Led project development, coordinated team collaboration, managed task delegation, and drove problem-solving during the national competition.</p>
           </div>
-          <div class="border-t border-slate-800 pt-3">
-            <p class="font-semibold text-white">Soft Nexis Data Science Program (3/3 Completed)</p>
-            <p class="text-slate-400 mt-1">Completed end-to-end EDA, ML Classification, and NLP Sentiment Analysis projects.</p>
+          <div class="border-t border-slate-100 pt-3">
+            <p class="font-bold text-slate-900">Soft Nexis Data Science Program (3/3 Completed)</p>
+            <p class="mt-1">Completed end-to-end EDA, ML Classification, and NLP Sentiment Analysis projects.</p>
           </div>
         </div>
       </div>
@@ -304,25 +315,28 @@
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="max-w-5xl mx-auto px-6 py-20 border-t border-slate-800/80 text-center">
-    <h2 class="text-3xl font-bold text-white mb-4">Let's Connect</h2>
-    <p class="text-slate-400 max-w-xl mx-auto mb-8">
+  <section id="contact" class="max-w-5xl mx-auto px-6 py-20 border-t border-indigo-100 text-center">
+    <h2 class="text-3xl font-bold text-slate-900 mb-4">Let's Connect</h2>
+    <p class="text-slate-600 max-w-xl mx-auto mb-8">
       Reach out for software development internships, data science roles, or project collaborations.
     </p>
-    <div class="flex flex-wrap justify-center gap-4">
-      <a href="mailto:harshithgonela@gmail.com" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 font-medium transition">
+    <div class="flex flex-wrap justify-center gap-3">
+      <a href="https://www.linkedin.com/in/harshith-raj-b5040b1b7" target="_blank" class="px-6 py-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold shadow-md shadow-sky-200 transition">
+        <i class="fab fa-linkedin mr-2"></i>LinkedIn
+      </a>
+      <a href="mailto:harshithgonela@gmail.com" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-md shadow-indigo-200 transition">
         <i class="fas fa-envelope mr-2"></i>harshithgonela@gmail.com
       </a>
-      <a href="tel:+918247788978" class="px-6 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-medium transition">
+      <a href="tel:+918247788978" class="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-semibold shadow-sm transition">
         <i class="fas fa-phone mr-2"></i>+91 8247788978
       </a>
-      <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-slate-500 font-medium transition">
+      <a href="https://github.com/GonelaHarshithRaj19" target="_blank" class="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-semibold shadow-sm transition">
         <i class="fab fa-github mr-2"></i>GitHub
       </a>
     </div>
   </section>
 
-  <footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500">
+  <footer class="border-t border-indigo-100 bg-white py-8 text-center text-sm text-slate-500">
     © 2026 Gonela Harshith Raj • Hyderabad, India
   </footer>
 
